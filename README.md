@@ -45,7 +45,3 @@ Raw descriptors reproduce most flags, so the outlier flags largely re-express in
 - ESOL is small (~1,100 molecules), mostly simple organics; results come from a single scaffold split.
 - Crippen cLogP is a computed value; melting point, the key brick-dust variable, is not in the data.
 - "Brick dust" is inferred from logS versus cLogP, not confirmed from crystal data. p-values are not corrected for multiple testing.
-
-## Files
-`fig1_descriptor_vs_logS.png`, `fig2_model_benchmark.png`, `fig3_pred_vs_measured.png`, `fig4_brick_dust_scatter.png`, `fig5_shap_flag_drivers.png`
-
